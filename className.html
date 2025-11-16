@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p class="para">This is the first paragraph.</p>
+    <p class="para">This is the second paragraph.</p>
+    <p class="para">This is the third paragraph.</p>
+
+    <h3 class="head">This is the Header one</h3>
+    <h3 class="head">This is the Header two</h3>
+    <h3 class="head">This is the Header three</h3>
+</body>
+
+<script>
+    const paragraphs = document.getElementsByClassName("para");
+    for (let i = 0; i < paragraphs.length; i++) {
+        paragraphs[i].style.color = "blue";
+    }
+
+    const headers = document.getElementsByClassName("head");
+    for (let i = 0; i < headers.length; i++) {
+        headers[i].style.color = "green";
+    }
+</script>
+</html>

@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<body>
+    <input type="text" placeholder="Enter your Name"/>
+    <input type="email" placeholder="Enter your email"/>
+    <input type="password" placeholder="Enter your password"/>
+
+    <button onclick="validate()">Submit</button>
+    <p id="msg"></p>
+</body>
+<script>
+    function validate(){
+        const inputs = document.getElementsByTagName("input");
+        for(let i=0; i<inputs.length; i++){
+            if(inputs[i].value === ""){
+                document.getElementById("msg").innerText = "Please fill all the fields";
+                return;
+            }
+        }
+        document.getElementById("msg").innerText = "All fields are filled successfully";
+    }
+</script>
+</html>

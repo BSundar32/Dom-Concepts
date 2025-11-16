@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+  <body>
+    <h1 id="header">Welcome to My Website</h1>
+    <p class="description">
+      This is a simple webpage to demonstrate querySelector.
+    </p>
+    <div>Enjoy exploring the content!</div>
+    <button onclick="showMessage()">Click Me</button>
+    <script>
+      function showMessage() {
+        const header = document.querySelector("#header");
+        const description = document.querySelector(".description");
+        const messageDiv = document.querySelector("div");
+        header.style.color = "purple";
+        description.style.fontStyle = "italic";
+        messageDiv.style.fontWeight = "bold";
+      }
+    </script>
+  </body>
+</html>
